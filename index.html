@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Eco-Counter Prospects — San Diego (Enhanced)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.awesome-markers/dist/leaflet.awesome-markers.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-control-search/dist/leaflet-search.min.css" />
+  <style>
+    html, body, #map { height: 100%; margin: 0; }
+    .popup-title { font-weight: 700; }
+    .popup-org { margin: 2px 0; }
+    .legend { background: white; padding: 8px 10px; border-radius: 6px; font-size: 12px; line-height: 1.4; }
+    .legend h4 { margin: 0 0 5px; font-size: 13px; }
+    .legend-item { display: flex; align-items: center; margin-bottom: 3px; }
+    .legend-color { width: 12px; height: 12px; margin-right: 6px; border: 1px solid #999; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.awesome-markers/dist/leaflet.awesome-markers.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+  <script src="https://unpkg.com/leaflet-control-search/dist/leaflet-search.min.js"></script>
+  <script>
+    var map = L.map('map', {
+      maxBounds: [[32.50, -117.60],[33.30, -116.80]],
+      maxBoundsViscosity: 1.0
+    }).setView([32.80, -117.10], 10);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    var markers = L.markerClusterGroup();
+    var colorMap = {
+      "Transportation": "blue",
+      "Parks & Recreation": "green",
+      "BID / Partnership": "orange",
+      "University / College": "red",
+      "Bike/Ped Advocacy": "purple"
+    };
+
+    function getIcon(cat) {
+      var color = colorMap[cat] || "cadetblue";
+      return L.AwesomeMarkers.icon({ icon: "info-sign", markerColor: color });
+    }
+
+    fetch('data.geojson')
+      .then(res => res.json())
+      .then(data => {
+        var geojsonLayer = L.geoJSON(data, {
+          pointToLayer: (feature, latlng) => {
+            return L.marker(latlng, { icon: getIcon(feature.properties.category) });
+          },
+          onEachFeature: (feature, layer) => {
+            const p = feature.properties;
+            let html = `
+              <div class="popup">
+                <div class="popup-title">${p.name}</div>
+                <div class="popup-org">${p.org_name}</div>
+                <a href="${p.website}" target="_blank">${p.website}</a>
+                <div style="margin-top:4px; font-size:12px; opacity:0.7">${p.category}</div>
+              </div>`;
+            layer.bindPopup(html);
+            layer.bindTooltip(p.org_name);
+          }
+        });
+        markers.addLayer(geojsonLayer);
+        map.addLayer(markers);
+
+        // Search control on org_name
+        var searchControl = new L.Control.Search({
+          layer: geojsonLayer,
+          propertyName: 'org_name',
+          zoom: 15,
+          marker: false
+        });
+        map.addControl(searchControl);
+
+        // Fit bounds
+        map.fitBounds(markers.getBounds(), { padding: [24,24] });
+
+        // Legend
+        var legend = L.control({position: 'bottomleft'});
+        legend.onAdd = function () {
+          var div = L.DomUtil.create('div', 'legend');
+          div.innerHTML = "<h4>Categories</h4>";
+          Object.keys(colorMap).forEach(cat => {
+            div.innerHTML += `<div class="legend-item">
+              <span class="legend-color" style="background:${colorMap[cat]}"></span>${cat}
+            </div>`;
+          });
+          return div;
+        };
+        legend.addTo(map);
+      });
+  </script>
+</body>
+</html>

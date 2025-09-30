@@ -1,0 +1,869 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "City of San Diego \u2013 Transportation Dept",
+        "org_name": "City of San Diego Transportation Department",
+        "website": "https://www.sandiego.gov/transportation",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.162,
+          32.717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "SANDAG (Regional Planning)",
+        "org_name": "San Diego Association of Governments (SANDAG)",
+        "website": "https://www.sandag.org",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.159,
+          32.716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Caltrans District 11 HQ",
+        "org_name": "Caltrans District 11",
+        "website": "https://dot.ca.gov/caltrans-near-me/district-11",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.198,
+          32.755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Diego International Airport",
+        "org_name": "San Diego County Regional Airport Authority",
+        "website": "https://www.san.org",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.196,
+          32.733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Port of San Diego",
+        "org_name": "Port of San Diego",
+        "website": "https://www.portofsandiego.org",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.17,
+          32.709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "MTS \u2013 Transit Operations",
+        "org_name": "San Diego Metropolitan Transit System (MTS)",
+        "website": "https://www.sdmts.com",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.153,
+          32.707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "NCTD \u2013 North County Transit District",
+        "org_name": "North County Transit District (NCTD)",
+        "website": "https://gonctd.com",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.379,
+          33.195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "City of Chula Vista \u2013 Transportation",
+        "org_name": "City of Chula Vista Public Works (Transportation)",
+        "website": "https://www.chulavistaca.gov/departments/public-works",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.084,
+          32.64
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "City of Oceanside \u2013 Transportation",
+        "org_name": "City of Oceanside Transportation",
+        "website": "https://www.ci.oceanside.ca.us",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.379,
+          33.195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "City of Escondido \u2013 Transportation",
+        "org_name": "City of Escondido Engineering/Traffic",
+        "website": "https://www.escondido.org",
+        "category": "Transportation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.082,
+          33.121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Balboa Park",
+        "org_name": "City of San Diego Parks & Recreation \u2013 Balboa Park",
+        "website": "https://balboapark.org",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.153,
+          32.731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mission Trails Regional Park",
+        "org_name": "Mission Trails Regional Park",
+        "website": "https://mtrp.org",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.033,
+          32.84
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Torrey Pines State Natural Reserve",
+        "org_name": "Torrey Pines State Natural Reserve",
+        "website": "https://www.torreypine.org",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.252,
+          32.921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mission Bay Park",
+        "org_name": "Mission Bay Park",
+        "website": "https://www.sandiego.gov/parks/parks/regional/missionbay",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.226,
+          32.778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Presidio Park",
+        "org_name": "Presidio Park",
+        "website": "https://www.sandiego.gov/park-and-recreation/parks/presidio",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.195,
+          32.758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kate Sessions Park",
+        "org_name": "Kate Sessions Neighborhood Park",
+        "website": "https://www.sandiego.gov/park-and-recreation/parks/neighborhood/katesessions",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.252,
+          32.806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sunset Cliffs Natural Park",
+        "org_name": "Sunset Cliffs Natural Park",
+        "website": "https://www.sandiego.gov/park-and-recreation/parks/shoreline/sunset",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.256,
+          32.732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Los Pe\u00f1asquitos Canyon Preserve",
+        "org_name": "Los Pe\u00f1asquitos Canyon Preserve",
+        "website": "https://www.sandiego.gov/park-and-recreation/parks/osp/lospenasquitos",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.178,
+          32.939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marian Bear Memorial Park",
+        "org_name": "Marian Bear Memorial Park",
+        "website": "https://www.sandiego.gov/park-and-recreation/parks/osp/marianbear",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.208,
+          32.833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Murray (Mission Trails)",
+        "org_name": "Lake Murray",
+        "website": "https://www.sandiego.gov/park-and-recreation/parks/osp/missiontrails/lakemurray",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.038,
+          32.789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Otay Valley Regional Park",
+        "org_name": "Otay Valley Regional Park",
+        "website": "https://www.ovrp.org",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.036,
+          32.608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tijuana River Estuarine Research Reserve",
+        "org_name": "Tijuana River National Estuarine Research Reserve",
+        "website": "https://trnerr.org",
+        "category": "Parks & Recreation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.12,
+          32.557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Downtown San Diego Partnership",
+        "org_name": "Downtown San Diego Partnership",
+        "website": "https://downtownsandiego.org",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.162,
+          32.714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gaslamp Quarter Association",
+        "org_name": "Gaslamp Quarter Association",
+        "website": "https://gaslamp.org",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.16,
+          32.711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Little Italy Association",
+        "org_name": "Little Italy Association of San Diego",
+        "website": "https://littleitalysd.com",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.168,
+          32.724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hillcrest Business Association",
+        "org_name": "Hillcrest Business Association",
+        "website": "https://hillcrestbia.org",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.161,
+          32.748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "North Park Main Street",
+        "org_name": "North Park Main Street",
+        "website": "https://northparkmainstreet.com",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.129,
+          32.747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Adams Avenue Business Association",
+        "org_name": "Adams Avenue Business Association",
+        "website": "https://www.adamsavenuebusiness.com",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.129,
+          32.763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "El Cajon Boulevard BIA",
+        "org_name": "El Cajon Boulevard Business Improvement Association",
+        "website": "https://theboulevard.org",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.129,
+          32.758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pacific Beach BID",
+        "org_name": "Discover Pacific Beach",
+        "website": "https://www.pacificbeach.org",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.235,
+          32.802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ocean Beach MainStreet Association",
+        "org_name": "Ocean Beach MainStreet Association",
+        "website": "https://oceanbeachsandiego.com",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.251,
+          32.748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "La Jolla Village Merchants Association",
+        "org_name": "La Jolla Village Merchants Association",
+        "website": "https://www.lajollabythesea.com",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.273,
+          32.847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Coronado MainStreet",
+        "org_name": "Coronado MainStreet Ltd.",
+        "website": "https://coronadomainstreet.com",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.178,
+          32.685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "La Mesa Village Association",
+        "org_name": "La Mesa Village Association",
+        "website": "https://lamesavillageassociation.org",
+        "category": "BID / Partnership"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.02,
+          32.766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "UC San Diego",
+        "org_name": "University of California San Diego (UC San Diego)",
+        "website": "https://ucsd.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.234,
+          32.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Diego State University",
+        "org_name": "San Diego State University (SDSU)",
+        "website": "https://www.sdsu.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.071,
+          32.775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "University of San Diego",
+        "org_name": "University of San Diego (USD)",
+        "website": "https://www.sandiego.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.189,
+          32.771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Diego City College",
+        "org_name": "San Diego City College",
+        "website": "https://www.sdcity.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.159,
+          32.717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Diego Mesa College",
+        "org_name": "San Diego Mesa College",
+        "website": "https://www.sdmesa.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.121,
+          32.803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Diego Miramar College",
+        "org_name": "San Diego Miramar College",
+        "website": "https://www.sdmiramar.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.118,
+          32.915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Point Loma Nazarene University",
+        "org_name": "Point Loma Nazarene University (PLNU)",
+        "website": "https://www.pointloma.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.251,
+          32.736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "National University (Kearny Mesa)",
+        "org_name": "National University",
+        "website": "https://www.nu.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.147,
+          32.833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Alliant International University",
+        "org_name": "Alliant International University",
+        "website": "https://www.alliant.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.128,
+          32.885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "CSU San Marcos",
+        "org_name": "California State University San Marcos",
+        "website": "https://www.csusm.edu",
+        "category": "University / College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.159,
+          33.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Diego County Bicycle Coalition",
+        "org_name": "San Diego County Bicycle Coalition",
+        "website": "https://sdbikecoalition.org",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.169,
+          32.724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Circulate San Diego",
+        "org_name": "Circulate San Diego",
+        "website": "https://www.circulatesd.org",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.158,
+          32.719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BikeSD",
+        "org_name": "BikeSD",
+        "website": "https://www.bikesd.org",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.161,
+          32.715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Diego Mountain Biking Association",
+        "org_name": "San Diego Mountain Biking Association (SDMBA)",
+        "website": "https://sdmba.com",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.119,
+          32.896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Diego River Park Foundation",
+        "org_name": "San Diego River Park Foundation",
+        "website": "https://sandiegoriver.org",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.197,
+          32.766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Friends of Balboa Park",
+        "org_name": "Friends of Balboa Park",
+        "website": "https://friendsbalboapark.org",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.153,
+          32.732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Friends of Rose Canyon",
+        "org_name": "Friends of Rose Canyon",
+        "website": "https://www.rosecanyon.org",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.225,
+          32.851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "I Love a Clean San Diego",
+        "org_name": "I Love A Clean San Diego",
+        "website": "https://www.cleansd.org",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.144,
+          32.823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Elijo Lagoon Conservancy",
+        "org_name": "Nature Collective (San Elijo Lagoon Conservancy)",
+        "website": "https://thenaturecollective.org",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.271,
+          33.024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Dieguito River Valley Conservancy",
+        "org_name": "San Dieguito River Valley Conservancy",
+        "website": "https://sdrvc.org",
+        "category": "Bike/Ped Advocacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.111,
+          32.988
+        ]
+      }
+    }
+  ]
+}
